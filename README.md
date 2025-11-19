@@ -21,7 +21,7 @@ Currently stuck in a love-hate relationship with power supplies that refuse to c
 1. **FreeRTOS** → Task priorities haunt my dreams 😵‍💫
 2. **RF & Telemetry** → LoRa? More like LoRaGE when packets vanish into the void 📡✨
 3. **Control Systems** → PID tuning until 3 AM because Kp = suffering 🤬📈
-4. **Ncurses UI** → Yes, I make CLIs pretty. Fight me 💅🖥️
+4. **Ncurses UI** → Yes, I make stupid TUI animations 🤡
 5. **Buck Converters** → LDOs are for cowards. Efficiency or death ⚡⚰️
 
 ---
